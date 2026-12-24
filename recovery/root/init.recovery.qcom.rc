@@ -97,3 +97,6 @@ on property:twrp.modules.loaded=true
 on property:vendor.sys.listeners.registered=true
     start gatekeeper-1-0
     start keystore2
+
+on post-fs-data
+    exec -- /system/bin/resetprop ro.build.version.release 17
